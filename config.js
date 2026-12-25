@@ -4,7 +4,7 @@ export const SESSION_STORAGE_KEY = 'sipenilaian_session';
 // URL Web App Google Apps Script (/exec) terpasang otomatis untuk semua admin & guru
 // Ganti dengan URL /exec hasil deployment GAS milik sekolah/pengelola.
 const DEFAULT_API_URL =
-  'https://script.google.com/macros/s/AKfycbyq8L27QaAf8-DmMasCOlklpiI3ufKgSUZlTqWFGBUCVcC0ZKVJM1cOn1weRYmO-U9L/exec';
+  'https://script.google.com/macros/s/AKfycbzxo4xE7lXgVogpTmAutBSU0riuSeMySHu6WXcdnrLSyJ2EF84qEgzSy9fJCu1d4MLj/exec';
 
 export const DEVELOPER_CONTACT = Object.freeze({
   brand: 'SiPenilai',
